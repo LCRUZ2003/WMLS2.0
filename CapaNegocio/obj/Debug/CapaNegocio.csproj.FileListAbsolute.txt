@@ -1,0 +1,12 @@
+C:\WMLS4.0\CapaNegocio\bin\Debug\SGIFDV4.0.mdf
+C:\WMLS4.0\CapaNegocio\bin\Debug\CapaNegocio.dll
+C:\WMLS4.0\CapaNegocio\bin\Debug\CapaNegocio.pdb
+C:\WMLS4.0\CapaNegocio\bin\Debug\CapaDatos.dll
+C:\WMLS4.0\CapaNegocio\bin\Debug\CapaEntidad.dll
+C:\WMLS4.0\CapaNegocio\bin\Debug\CapaDatos.pdb
+C:\WMLS4.0\CapaNegocio\bin\Debug\CapaEntidad.pdb
+C:\WMLS4.0\CapaNegocio\obj\Debug\CapaNegocio.csproj.AssemblyReference.cache
+C:\WMLS4.0\CapaNegocio\obj\Debug\CapaNegocio.csproj.CoreCompileInputs.cache
+C:\WMLS4.0\CapaNegocio\obj\Debug\CapaNego.81B9D119.Up2Date
+C:\WMLS4.0\CapaNegocio\obj\Debug\CapaNegocio.dll
+C:\WMLS4.0\CapaNegocio\obj\Debug\CapaNegocio.pdb

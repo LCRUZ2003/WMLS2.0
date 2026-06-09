@@ -1,0 +1,16 @@
+C:\WMLS4.0\CapaPresentacion\bin\Debug\SGIFDV4.0.mdf
+C:\WMLS4.0\CapaPresentacion\bin\Debug\SDIFDV4.0.exe.config
+C:\WMLS4.0\CapaPresentacion\bin\Debug\SDIFDV4.0.exe
+C:\WMLS4.0\CapaPresentacion\bin\Debug\SDIFDV4.0.pdb
+C:\WMLS4.0\CapaPresentacion\bin\Debug\CapaEntidad.dll
+C:\WMLS4.0\CapaPresentacion\bin\Debug\CapaNegocio.dll
+C:\WMLS4.0\CapaPresentacion\bin\Debug\CapaEntidad.pdb
+C:\WMLS4.0\CapaPresentacion\bin\Debug\CapaNegocio.pdb
+C:\WMLS4.0\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\WMLS4.0\CapaPresentacion\obj\Debug\SDIFDV4._0.Properties.Resources.resources
+C:\WMLS4.0\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.GenerateResource.cache
+C:\WMLS4.0\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\WMLS4.0\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\WMLS4.0\CapaPresentacion\obj\Debug\SDIFDV4.0.exe
+C:\WMLS4.0\CapaPresentacion\obj\Debug\SDIFDV4.0.pdb
+C:\WMLS4.0\CapaPresentacion\obj\Debug\SDIFDV4.0.exe.config
